@@ -9,6 +9,7 @@ edit_uri: 'blob/master/docs'
 
 theme:
   name: material
+  font: false
   palette:
     # Palette toggle for light mode
     - media: '(prefers-color-scheme: light)'
@@ -25,6 +26,9 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
+
+extra_css:
+  - stylesheets/fonts.css
 
 markdown_extensions:
   - attr_list
