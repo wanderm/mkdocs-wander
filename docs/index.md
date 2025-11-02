@@ -1,8 +1,10 @@
-# S2I MkDocs Example
+# MkDocs Example Writen by Wander
 
-An `index.md` file is mandatory for those who don't want to use the plugin i18n, and hence their documentation will be in one language. More information on how to configure a single language site [here](https://how-to.docs.cern.ch/advanced/single_language/){target=_blank}.
+No diretorio docs e' obrigatorio ter um arquivo `index.md`. Veja site [here](https://how-to.docs.cern.ch/advanced/single_language/){target=_blank}.
 
-For those who want to have multilanguage sites or simply want to configure their single language sites through the i18n plugin, this file has to be removed, since the use of the i18n plugin requires following the file name convection `filename.<language>.md`. You can see more information on how to configure a multilanguage site [here](https://how-to.docs.cern.ch/advanced/multi_language/){target=_blank}.
+O MkDocs apresenta-se como um excelente ferramenta para ser utilizada como uma plataforma para Documentacao. 
+Toda a documentacao tecnica referente aos projetos SisMOM e SIPEC deve ser escrita nesta plataforma, pela facilidade de uso e implemntacao.
+You can see more information on how to configure a multilanguage site [here](https://how-to.docs.cern.ch/advanced/multi_language/){target=_blank}.
 
 More information on how this page was created is available at [S2I MkDocs Container GitLab repository](https://gitlab.cern.ch/authoring/documentation/s2i-mkdocs-container){target=_blank}.
 

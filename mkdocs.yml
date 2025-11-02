@@ -1,5 +1,5 @@
-site_name: S2I MkDocs Example
-site_description: S2I MkDocs Example
+site_name: MkDocs Example - Wander
+site_description: MkDocs Example Made by Wander
 site_author: CERN Authoring
 site_url: https://s2i-mkdocs-example.docs.cern.ch/
 
@@ -45,33 +45,33 @@ extra:
       link: ./gl/
       lang: gl
 
-plugins:
-  - search
-  - i18n:
-      default_language: en
-      languages:
-        en: english
-        fr: français
-        gl: galego
-      nav_translations:
-        en:
-          Chapter1: Chapter 1
-          Subchapter1: Chapter 1.1
-          Subchapter1a: Chapter 1.1.1
-          Chapter2: Chapter 2
-          Interesting links: Links to resources
-        fr:
-          Chapter1: Chapitre 1
-          Subchapter1: Chapitre 1.1
-          Subchapter1a: Chapitre 1.1.1
-          Chapter2: Chapitre 2
-          Interesting links: Liens vers des ressources
-        gl:
-          Chapter1: Capítulo 1
-          Subchapter1: Capítulo 1.1
-          Subchapter1a: Capítulo 1.1.1
-          Chapter2: Capítulo 2
-          Interesting links: Links a fontes
+        #plugins:
+        #  - search
+        #  - i18n:
+        #      default_language: en
+        #      languages:
+        #        en: english
+        #        fr: français
+        #        gl: galego
+        #      nav_translations:
+        #        en:
+        #          Chapter1: Chapter 1
+        #          Subchapter1: Chapter 1.1
+        #          Subchapter1a: Chapter 1.1.1
+        #          Chapter2: Chapter 2
+        #          Interesting links: Links to resources
+        #        fr:
+        #          Chapter1: Chapitre 1
+        #          Subchapter1: Chapitre 1.1
+        #          Subchapter1a: Chapitre 1.1.1
+        #          Chapter2: Chapitre 2
+        #          Interesting links: Liens vers des ressources
+        #        gl:
+        #          Chapter1: Capítulo 1
+        #          Subchapter1: Capítulo 1.1
+        #          Subchapter1a: Capítulo 1.1.1
+        #          Chapter2: Capítulo 2
+        #          Interesting links: Links a fontes
 
 # # [Legacy] If you want to use only one language for your documentation
 # # and you don't want to configure it through the i18n plugin
